@@ -61,6 +61,9 @@
   "spotlightSectionViewModes": {
     "apps": "list"
   },
+  "appDrawerSectionViewModes": {
+    "apps": "list"
+  },
   "useAutoLocation": true,
   "networkPreference": "ethernet",
   "cursorSettings": {
@@ -274,5 +277,5 @@
   },
   "frameThickness": 2,
   "frameBarSize": 24,
-  "configVersion": 17
+  "configVersion": 18
 }
