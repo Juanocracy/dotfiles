@@ -216,3 +216,4 @@ libreoffice/
 .parsec-persistent/
 .config/DankMaterialShell/.changelog-*
 .ssh/
+VirtualBox VMs/
