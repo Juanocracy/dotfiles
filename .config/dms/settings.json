@@ -183,15 +183,21 @@
       ],
       "centerWidgets": [
         {
-          "id": "clock",
-          "enabled": true
-        },
-        {
           "id": "weather",
           "enabled": true
         },
         {
+          "id": "island",
+          "enabled": true,
+          "islandHomeCompactTight": true,
+          "islandWidgetBackground": true
+        },
+        {
           "id": "bongoCat",
+          "enabled": true
+        },
+        {
+          "id": "systemUpdate",
           "enabled": true
         }
       ],
@@ -230,14 +236,6 @@
         },
         {
           "id": "clipboard",
-          "enabled": true
-        },
-        {
-          "id": "notificationButton",
-          "enabled": true
-        },
-        {
-          "id": "vpn",
           "enabled": true
         },
         {
@@ -467,7 +465,7 @@
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
-        "autoPosition": true,
+        "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff"
       }
@@ -536,6 +534,37 @@
         ],
         "syncPositionAcrossScreens": true,
         "shape": "round"
+      }
+    },
+    {
+      "id": "lw_1797187375486_klclo9mlo",
+      "widgetType": "systemMonitor",
+      "name": "System Monitor",
+      "enabled": true,
+      "config": {
+        "syncPositionAcrossScreens": true,
+        "showHeader": true,
+        "transparency": 0.8,
+        "colorMode": "primary",
+        "customColor": "#ffffff",
+        "showCpu": true,
+        "showCpuGraph": true,
+        "showCpuTemp": true,
+        "showGpuTemp": false,
+        "gpuPciId": "",
+        "showMemory": true,
+        "showMemoryGraph": true,
+        "showNetwork": true,
+        "showNetworkGraph": true,
+        "showDisk": true,
+        "showTopProcesses": false,
+        "topProcessCount": 3,
+        "topProcessSortBy": "cpu",
+        "layoutMode": "auto",
+        "graphInterval": 60,
+        "displayPreferences": [
+          "all"
+        ]
       }
     }
   ],
@@ -640,7 +669,7 @@
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
-        "autoPosition": true,
+        "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff"
       }
@@ -721,5 +750,37 @@
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "avatarRing": "none",
-  "lockScreenShowPowerActions": true
+  "lockScreenShowPowerActions": true,
+  "currentThemeCategory": "dynamic",
+  "wallpaperBackgroundColorMode": "black",
+  "dashTabs": [
+    {
+      "id": "overview",
+      "enabled": true
+    },
+    {
+      "id": "media",
+      "enabled": true
+    },
+    {
+      "id": "wallpaper",
+      "enabled": true
+    },
+    {
+      "id": "weather",
+      "enabled": true
+    },
+    {
+      "id": "wellbeing",
+      "enabled": true
+    },
+    {
+      "id": "notifications",
+      "enabled": false
+    },
+    {
+      "id": "settings",
+      "enabled": false
+    }
+  ]
 }

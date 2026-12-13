@@ -7,11 +7,11 @@
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "commandRunner": {
       "repo": "https://github.com/devnullvoid/dms-command-runner",
-      "commit": "ea59490eede60d7dc87697b670f1eccc6ad54593"
+      "commit": "15975a120e36788b072bfee43ebe3edff1502f4f"
     },
     "dankBatteryAlerts": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
@@ -20,7 +20,7 @@
     },
     "emojiLauncher": {
       "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
-      "commit": "fc385900e6df292f0a7e5bdda4e3e37169897d7c"
+      "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
     },
     "grimblast": {
       "repo": "https://github.com/TaylanTatli/dms-plugins",
@@ -33,7 +33,7 @@
     },
     "webSearch": {
       "repo": "https://github.com/devnullvoid/dms-web-search",
-      "commit": "821f5b437ea96739ce1cbc85ce324fb55e8884bb"
+      "commit": "b4af103bb915c90eeb28a50de27389e461355a23"
     }
   }
 }

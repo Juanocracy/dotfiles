@@ -42,9 +42,10 @@
     "enabled": true,
     "mouseEnabled": true,
     "showMetrics": true,
-    "catYOffset": -1,
+    "catYOffset": 0,
     "soundEnabled": false,
-    "catColorMode": "classic"
+    "catColorMode": "classic",
+    "catSizePercent": 100
   },
   "linuxWallpaperEngine": {
     "enabled": false,
