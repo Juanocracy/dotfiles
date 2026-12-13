@@ -217,3 +217,4 @@ libreoffice/
 .config/DankMaterialShell/.changelog-*
 .ssh/
 VirtualBox VMs/
+.config/dms/plugins/
