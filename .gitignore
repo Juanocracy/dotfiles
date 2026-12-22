@@ -231,3 +231,6 @@ VirtualBox VMs/
 /.config/nvim/lua/lualine/themes
 /.config/hypr/dms/colors.lua
 .config/dms/.changelog-*
+/.config/Vencord/themes
+/.config/dms/zen.css
+/.config/dms/plugins.lock.json
