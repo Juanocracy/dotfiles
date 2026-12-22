@@ -54,5 +54,11 @@
       "eDP-1": "3032598625",
       "*": "3032598625"
     }
+  },
+  "quickCapture": {
+    "enabled": true
+  },
+  "dmsScreenshot": {
+    "enabled": true
   }
 }
