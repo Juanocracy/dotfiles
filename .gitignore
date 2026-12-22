@@ -218,3 +218,16 @@ libreoffice/
 .ssh/
 VirtualBox VMs/
 .config/dms/plugins/
+.config/bitburner/
+.config/kritadisplayrc
+.config/krita
+.config/nicotine
+.config/nvim/colors
+.config/qBittorrent
+.config/qt5ct
+.config/qt6ct
+.config/spek
+.config/kritarc
+/.config/nvim/lua/lualine/themes
+/.config/hypr/dms/colors.lua
+.config/dms/.changelog-*
