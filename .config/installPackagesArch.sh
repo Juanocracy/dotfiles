@@ -107,7 +107,7 @@ sistema=(
 escritorio=(
   # Hyprland
   hyprland                    # Compositor: maneja ventanas y espacios de trabajo
-  grimblast-git               # Capturas de pantalla
+  grimblast-git               # Capturas de pantalla; lo usa el plugin de Dux
   xdg-desktop-portal-hyprland # Compartir pantalla
   xdg-desktop-portal-gtk      # Ventanas de abrir y guardar archivos
   uwsm                        # Inicia Hyprland con systemd
@@ -420,6 +420,8 @@ intentar "tree-sitter-cli y mermaid-cli" \
 
 titulo "Zsh"
 # Conserva tu .zshrc y no abre una shell nueva a mitad del script.
+# Al clonar los dotfiles, git deja esta carpeta vacía; así no se instalaría.
+rmdir ~/.oh-my-zsh 2>/dev/null
 if [[ ! -d ~/.oh-my-zsh ]]; then
   if instalador=$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh); then
     intentar "oh-my-zsh" env RUNZSH=no CHSH=no KEEP_ZSHRC=yes sh -c "$instalador"
