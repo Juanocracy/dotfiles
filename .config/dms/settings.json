@@ -935,5 +935,7 @@
   "acSuspendTimeout": 900,
   "acSuspendBehavior": 2,
   "lockBeforeSuspend": true,
-  "acLockTimeout": 600
+  "acLockTimeout": 600,
+  "fontFamily": "SF Pro Text",
+  "displayFontFamily": "SF Pro Display"
 }
