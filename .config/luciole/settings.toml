@@ -1,0 +1,19 @@
+schema_version = 1
+
+[browser]
+accessed_column_width = 156
+always_show_status_bar = true
+background_opacity = 0.5
+created_column_width = 156
+group_column_width = 128
+items_column_width = 96
+location_column_width = 260
+modified_column_width = 156
+name_column_width = 235
+owner_column_width = 128
+permissions_column_width = 112
+preview_width = 208
+show_hidden = true
+show_permanent_deletion = true
+size_column_width = 118
+type_column_width = 152

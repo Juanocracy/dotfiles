@@ -1,7 +1,7 @@
 local M = "SUPER"
 
 local terminal = "kitty"
-local fileManager = "thunar"
+local fileManager = "luciole"
 
 -- =========================
 -- BASIC

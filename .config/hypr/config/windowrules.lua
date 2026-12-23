@@ -14,7 +14,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "thunar" },
+	match = { class = "^(dev\\.noctalia\\.luciole)$" },
 	float = true,
 })
 
