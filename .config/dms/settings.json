@@ -158,7 +158,7 @@
       "cursorHideTimeout": 0
     }
   },
-  "fadeToLockEnabled": false,
+  "fadeToLockEnabled": true,
   "terminalsAlwaysDark": true,
   "matugenTemplateNeovim": true,
   "maxFprintTries": 3,
@@ -929,5 +929,11 @@
   "foregroundLayerTransparency": 1,
   "screenCornersEnabled": false,
   "iconFinish": "both",
-  "iconFinishStrength": -1
+  "iconFinishStrength": -1,
+  "acMonitorTimeout": 0,
+  "acPostLockMonitorTimeout": 900,
+  "acSuspendTimeout": 900,
+  "acSuspendBehavior": 2,
+  "lockBeforeSuspend": true,
+  "acLockTimeout": 600
 }
